@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ssekyanzi Peter Davis | Python, Flutter &amp; React Developer</title>
+<meta name="description" content="Portfolio of Ssekyanzi Peter Davis, a programmer building mobile apps, web apps and backends with Python, Flutter and React.">
+<style>
+:root{--bg:#0a0f1c;--panel:#111a2e;--line:#223150;--text:#e8eefc;--muted:#99a8c7;--accent:#4fd1c5;--accent2:#7c8cff}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--text);line-height:1.65}
+[hidden]{display:none!important}
+a{color:inherit;text-decoration:none}
+a:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.wrap{max-width:1040px;margin:0 auto;padding:0 22px}
+nav{position:sticky;top:0;z-index:5;background:rgba(10,15,28,.88);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;justify-content:space-between;align-items:center;height:62px;gap:12px}
+.logo{font-weight:800;font-size:1.15rem}.logo span{color:var(--accent)}
+nav ul{display:flex;gap:22px;list-style:none;font-size:.93rem;color:var(--muted)}
+nav ul a:hover{color:var(--accent)}
+.hero{display:grid;grid-template-columns:1.15fr .85fr;gap:44px;align-items:center;padding-top:84px;padding-bottom:70px}
+.eyebrow{color:var(--accent);font-weight:600;margin-bottom:10px}
+h1{font-size:clamp(2.3rem,6vw,3.9rem);line-height:1.08;letter-spacing:-.02em;margin-bottom:18px}
+h1 em{font-style:normal;background:linear-gradient(90deg,var(--accent),var(--accent2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.lead{color:var(--muted);font-size:1.1rem;max-width:34rem}
+.actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.btn{display:inline-block;padding:12px 22px;border-radius:10px;font-weight:650;border:1px solid var(--line)}
+.btn:hover{border-color:var(--accent)}
+.primary{background:linear-gradient(90deg,var(--accent),var(--accent2));color:#07101f;border:0}
+.code{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:22px;font:0.86rem/1.9 ui-monospace,Consolas,monospace;box-shadow:0 30px 70px rgba(0,0,0,.45);overflow-x:auto;white-space:pre}
+.k{color:var(--accent2)}.s{color:var(--accent)}
+section{padding:64px 0;border-top:1px solid var(--line)}
+h2{font-size:1.8rem;margin-bottom:8px}
+.sub{color:var(--muted);margin-bottom:30px}
+.grid{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(270px,1fr))}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:24px}
+.card h3{margin-bottom:10px;font-size:1.18rem}
+.card p,.card li{color:var(--muted);font-size:.96rem}
+.card ul{padding-left:18px;margin-top:10px}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.tags span{font-size:.78rem;padding:4px 10px;border:1px solid var(--line);border-radius:99px;color:var(--accent)}
+.status{display:inline-block;font-size:.75rem;font-weight:700;color:var(--accent2);margin-bottom:8px}
+.contact{text-align:center}.contact .actions{justify-content:center}
+footer{padding:28px 0;border-top:1px solid var(--line);color:var(--muted);font-size:.88rem;text-align:center}
+.float{position:fixed;right:18px;bottom:18px;z-index:6;width:56px;height:56px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 8px 24px rgba(0,0,0,.45)}
+@media(max-width:780px){.code{font-size:.74rem;padding:16px}.hero{grid-template-columns:minmax(0,1fr);padding-top:54px}nav ul{gap:14px;font-size:.85rem}.logo .full{display:none}}
+</style>
+</head>
+<body>
+<nav><div class="wrap">
+  <a class="logo" href="#top">SPD<span>.</span></a>
+  <ul><li><a href="#about">About</a></li><li><a href="#skills">Skills</a></li><li><a href="#projects">Projects</a></li><li><a href="#contact">Contact</a></li></ul>
+</div></nav>
+
+<main id="top">
+<div class="wrap hero">
+  <div>
+    <p class="eyebrow">Hello, I'm</p>
+    <h1>Ssekyanzi <em>Peter Davis</em></h1>
+    <p class="lead">A programmer working with Python, Flutter and React. I build mobile apps, web interfaces and the backends that power them.</p>
+    <div class="actions">
+      <a class="btn primary" href="https://wa.me/256777472432?text=Hello%20Peter%2C%20I%20saw%20your%20portfolio." target="_blank" rel="noopener">Chat on WhatsApp</a>
+      <a class="btn" href="#projects">View my work</a>
+      <a class="btn gh" href="https://github.com" target="_blank" rel="noopener" hidden>GitHub</a>
+    </div>
+  </div>
+  <div class="code" aria-hidden="true"><span class="k">class</span> Developer:
+    name = <span class="s">"Ssekyanzi Peter Davis"</span>
+    stack = [<span class="s">"Python"</span>, <span class="s">"Flutter"</span>,
+             <span class="s">"React"</span>]
+    location = <span class="s">"Uganda"</span>
+
+    <span class="k">def</span> goal(self):
+        <span class="k">return</span> <span class="s">"Build useful software"</span></div>
+</div>
+
+<section id="about"><div class="wrap">
+  <h2>About me</h2>
+  <p class="sub" style="max-width:44rem;margin:0">I enjoy turning real problems into working software, from the database and API through to the screen people touch. My recent work includes a transport management platform designed around how a water transport business operates in Uganda, and an algorithmic trading bot. I am looking for a role where I can contribute to a team and keep growing.</p>
+</div></section>
+
+<section id="skills"><div class="wrap">
+  <h2>Skills</h2><p class="sub">Tools I use to design and build.</p>
+  <div class="grid">
+    <div class="card"><h3>Mobile</h3><p>Cross-platform apps from one codebase.</p><div class="tags"><span>Flutter</span><span>Dart</span><span>Riverpod</span><span>GoRouter</span><span>Dio</span><span>Material 3</span></div></div>
+    <div class="card"><h3>Backend</h3><p>APIs, authentication and data modelling.</p><div class="tags"><span>Python</span><span>Django</span><span>Django REST Framework</span><span>PostgreSQL</span><span>JWT</span><span>RBAC</span></div></div>
+    <div class="card"><h3>Web</h3><p>Responsive, component-based interfaces.</p><div class="tags"><span>React</span></div></div>
+  </div>
+</div></section>
+
+<section id="projects"><div class="wrap">
+  <h2>Featured projects</h2><p class="sub">Work currently in development.</p>
+  <div class="grid">
+    <article class="card">
+      <span class="status">IN DEVELOPMENT</span>
+      <h3>Water Transport Management System</h3>
+      <p>A platform for a water transport company operating on Lake Victoria from Kasenyi landing site, planned to scale to other markets.</p>
+      <ul><li>Customer app, staff app and admin dashboard</li><li>QR tickets, maps and push notifications</li><li>MTN MoMo and Airtel Money payments</li><li>PDF and Excel reporting</li></ul>
+      <div class="tags"><span>Flutter</span><span>Django REST</span><span>PostgreSQL</span><span>FCM</span></div>
+    </article>
+    <article class="card">
+      <span class="status">IN DEVELOPMENT</span>
+      <h3>Forex Trading Bot</h3>
+      <p>A rule-based trading bot that reads market structure across two timeframes.</p>
+      <ul><li>1-hour chart sets market direction</li><li>15-minute chart finds order blocks and supply and demand zones</li><li>Liquidity concepts in the strategy</li><li>Position sizing that scales with account capital</li></ul>
+      <div class="tags"><span>Algorithmic trading</span><span>Risk management</span></div>
+    </article>
+  </div>
+</div></section>
+
+<section id="contact" class="contact"><div class="wrap">
+  <h2>Let's work together</h2>
+  <p class="sub">Hiring, or have a project in mind? Send me a message.</p>
+  <div class="actions">
+    <a class="btn primary" href="https://wa.me/256777472432?text=Hello%20Peter%2C%20I%20saw%20your%20portfolio." target="_blank" rel="noopener">WhatsApp +256 777 472432</a>
+    <a class="btn" href="tel:+256777472432">Call me</a>
+    <a class="btn gh" href="https://github.com" target="_blank" rel="noopener" hidden>GitHub</a>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="wrap">&copy; 2026 Ssekyanzi Peter Davis</div></footer>
+
+<a class="float" href="https://wa.me/256777472432" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+  <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linejoin="round"><path d="M21 11.5a8.5 8.5 0 0 1-12.6 7.4L3 21l2.1-5.2A8.5 8.5 0 1 1 21 11.5z"/></svg>
+</a>
+
+<script>
+// On GitHub Pages, the GitHub buttons link to your profile automatically.
+if (location.hostname.endsWith('.github.io')) {
+  var user = location.hostname.split('.')[0];
+  document.querySelectorAll('.gh').forEach(function (a) { a.href = 'https://github.com/' + user; a.hidden = false; });
+}
+</script>
+</body>
+</html>
